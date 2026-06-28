@@ -1,0 +1,10 @@
+# 仓颉编译产物
+target/
+
+# IDE
+.vscode/
+.idea/
+
+# 操作系统
+.DS_Store
+Thumbs.db

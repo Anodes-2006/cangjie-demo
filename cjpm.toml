@@ -1,0 +1,15 @@
+[package]
+  cjc-version = "1.1.3"
+  name = "demo"
+  organization = ""
+  description = "仓颉单元测试 CI/CD 示例项目"
+  version = "1.0.0"
+  target-dir = ""
+  script-dir = ""
+  output-type = "executable"
+  compile-option = ""
+  override-compile-option = ""
+  link-option = ""
+  package-configuration = {}
+
+[dependencies]
