@@ -44,4 +44,11 @@ class CalcTest {
         @Assert(square(0), 0)
         @Assert(square(-4), 16)
     }
+
+    @TestCase
+    func testCube() {
+        @Assert(cube(2), 8)
+        @Assert(cube(0), 0)
+        @Assert(cube(-3), -27)
+    }
 }

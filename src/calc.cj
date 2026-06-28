@@ -27,3 +27,8 @@ func div(a: Int64, b: Int64): Int64 {
 func square(x: Int64): Int64 {
     return x * x
 }
+
+// 立方
+func cube(x: Int64): Int64 {
+    return x * x * x
+}
